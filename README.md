@@ -23,3 +23,6 @@ This project is kept intentionally minimal, but contributions are very welcome. 
 ## License
 
 This project is licensed under the MIT License.
+
+
+*Documentation was created with the help of AI
